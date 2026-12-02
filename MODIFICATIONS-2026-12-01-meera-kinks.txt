@@ -1,0 +1,24 @@
+AKATech — ajout de Meëra Kinks (01/12/2026, v3)
+===============================================
+Meëra Kinks devient le projet n° 27 : boutique en ligne de soins pour cheveux crépus (https://www.meerakinks.com),
+rubrique « E-commerce ». Problème et solution repris du cahier des charges v2.7 (§1.1 et §1.2), réécrits sans terme technique.
+Fonctions présentées comme faites : commande + WhatsApp, promotions, lettre d'information, suivi de provenance, jeu avec classement.
+
+MODIFIÉS
+  lib/data.js                entrée id 27 (live: true, progress: 80 → affiche « En cours · 80 % »)
+  lib/project-categories.js  27 → rubrique « E-commerce »
+  lib/project-i18n.js        description EN et ES
+  lib/project-stories.js     texte « côté client » (problème, solution, 6 fonctions, résultat)
+  README.md                  21 réalisations ; Meëra Kinks dans la rubrique E-commerce
+NOUVEAUX
+  public/images/projects/meera-kinks-preview.webp      (1581 × 743)  capture ordinateur fournie par Aka
+  public/images/projects/meera-kinks-responsive.webp   (720 × 1600)  capture mobile fournie par Aka
+
+À SAVOIR
+  - progress: 80 est une ESTIMATION (le projet n'est pas terminé) : à ajuster dans lib/data.js. Le chiffre s'affiche sur le site.
+    Mets progress: 100 (ou supprime la ligne) pour afficher « Livré ».
+  - Comme REKOLLECTE, le projet est « live » : il compte dans « Projets livrés » (20 → 21) et entre dans « Nos dernières
+    réalisations ». Mets live: false pour l'en sortir (le lien « Voir le site » disparaît alors aussi).
+  - Les URL d'images passent par cld() : lance npm run upload-images pour envoyer les deux captures sur Cloudinary.
+  - Le tunnel 3D /explorer intègre aussi Meëra Kinks (capture ordinateur).
+  - public/llms.txt (llms-2) n'était pas dans l'archive : non modifié.
